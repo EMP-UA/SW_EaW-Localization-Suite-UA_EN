@@ -3,7 +3,8 @@
 > Набір інструментів для локалізації Star Wars: Empire at War та Forces of Corruption (рушій Alamo)
 > Localization toolset for Star Wars: Empire at War and Forces of Corruption (Alamo engine)
 
-[![Version](https://img.shields.io/badge/Version-1.1.0-8A46C1.svg)](https://github.com/EMP-UA/SW_EaW-Localization-Suite-UA_EN/releases)
+[![Version](https://img.shields.io/github/v/release/EMP-UA/SW_EaW-Localization-Suite-UA_EN?color=8A46C1)](https://github.com/EMP-UA/SW_EaW-Localization-Suite-UA_EN/releases)
+[![Downloads](https://img.shields.io/github/downloads/EMP-UA/SW_EaW-Localization-Suite-UA_EN/total?color=8A46C1)](https://github.com/EMP-UA/SW_EaW-Localization-Suite-UA_EN/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-8A46C1.svg)](LICENSE)
 [![Platform: Windows 10 | 11](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-C989F3.svg)](https://github.com/EMP-UA/SW_EaW-Localization-Suite-UA_EN)
 [![.NET 10](https://img.shields.io/badge/.NET-10.0-8A46C1.svg)](https://dotnet.microsoft.com/download/dotnet/10.0)
